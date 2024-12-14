@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools", "setuptools_scm"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools_scm]
+version_file = "danbooru_img_bot/_version.py"
+
+[project]
+name = "danbooru_img_bot"
+dynamic = ["version"]
+description = "Telegram bot that fetches images/videos from https://danbooru.donmai.us/"
+requires-python = ">=3.12"
+dependencies = [
+    "aiohttp>=3.10.10",
+    "python-telegram-bot>=21.7",
+]
+
+[project.scripts]
+danbooru_img_bot = "danbooru_img_bot.bot:main"
