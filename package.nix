@@ -14,7 +14,7 @@ python3.pkgs.buildPythonApplication rec {
 
   build-system = with python3.pkgs; [
     setuptools
-    setuptools_scm
+    setuptools-scm
   ];
 
   dependencies = with python3.pkgs; [
