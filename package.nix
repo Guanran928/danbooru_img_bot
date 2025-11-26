@@ -23,7 +23,7 @@ python3.pkgs.buildPythonApplication rec {
   ];
 
   meta = {
-    homepage = "https://git.ny4.dev/nyancat/danbooru_img_bot";
+    homepage = "https://github.com/Guanran928/danbooru_img_bot";
     license = lib.licenses.mit;
     mainProgram = "danbooru_img_bot";
   };
